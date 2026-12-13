@@ -3,7 +3,7 @@
   "versionCode": 63,
   "downloadUrl": "https://raw.githubusercontent.com/0xakki/habitstat-release/main/apk/habitstat-1.0.62.apk",
   "sha256": "63c546d05963d05ce144d3f5eb4f6d463bb77ba48b2d240a59a83d2cc82297b5",
-  "releaseNotes": "HabitStat 1.0.62: hapus quest sekarang soft delete - riwayat tetap tersimpan dan tidak hilang saat sinkronisasi. Habit/daily bisa di-retire (dikunci) dan wajib dihubungkan ke pengganti yang naik satu tier di rantai yang sama; base XP/Mora berlipat tiap tier (x1, x2, x4, x8, x16, maks tier 5). Aturan yang sama berlaku di web, app Android, dan MCP. Android ARM64.",
-  "publishedAt": "2026-12-13T15:57:36Z",
+  "releaseNotes": "HabitStat 1.0.62: hapus quest sekarang soft delete (riwayat tetap tersimpan, tombstone cloud menyimpan data lengkap). Habit/daily bisa dipensiunkan (dikunci) dan ditautkan ke penggantinya yang wajib naik satu tier dalam rantai yang sama; XP/Mora dasar berlipat tiap tier (x1, x2, x4, x8, x16, maksimal tier 5). Aturan sama di web, app Android, dan MCP. Android ARM64.",
+  "publishedAt": "2026-12-13T15:57:44Z",
   "server": "github-releases"
 }
